@@ -1,0 +1,2481 @@
+{
+  "source": "wagtail/images/image_operations.py",
+  "construct": [
+    {
+      "spec": "fill-800x600",
+      "operation": "FillOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "fill"
+        },
+        "width": {
+          "type": "int",
+          "value": 800
+        },
+        "height": {
+          "type": "int",
+          "value": 600
+        },
+        "crop_closeness": {
+          "type": "float",
+          "value": 0.0,
+          "repr": "0.0"
+        }
+      },
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "hello-800x600",
+      "operation": "FillOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "hello"
+        },
+        "width": {
+          "type": "int",
+          "value": 800
+        },
+        "height": {
+          "type": "int",
+          "value": 600
+        },
+        "crop_closeness": {
+          "type": "float",
+          "value": 0.0,
+          "repr": "0.0"
+        }
+      },
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-800x600-c0",
+      "operation": "FillOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "fill"
+        },
+        "width": {
+          "type": "int",
+          "value": 800
+        },
+        "height": {
+          "type": "int",
+          "value": 600
+        },
+        "crop_closeness": {
+          "type": "float",
+          "value": 0.0,
+          "repr": "0.0"
+        }
+      },
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-800x600-c100",
+      "operation": "FillOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "fill"
+        },
+        "width": {
+          "type": "int",
+          "value": 800
+        },
+        "height": {
+          "type": "int",
+          "value": 600
+        },
+        "crop_closeness": {
+          "type": "float",
+          "value": 1.0,
+          "repr": "1.0"
+        }
+      },
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-800x600-c50",
+      "operation": "FillOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "fill"
+        },
+        "width": {
+          "type": "int",
+          "value": 800
+        },
+        "height": {
+          "type": "int",
+          "value": 600
+        },
+        "crop_closeness": {
+          "type": "float",
+          "value": 0.5,
+          "repr": "0.5"
+        }
+      },
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-800x600-c1000",
+      "operation": "FillOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "fill"
+        },
+        "width": {
+          "type": "int",
+          "value": 800
+        },
+        "height": {
+          "type": "int",
+          "value": 600
+        },
+        "crop_closeness": {
+          "type": "int",
+          "value": 1
+        }
+      },
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-800000x100",
+      "operation": "FillOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "fill"
+        },
+        "width": {
+          "type": "int",
+          "value": 800000
+        },
+        "height": {
+          "type": "int",
+          "value": 100
+        },
+        "crop_closeness": {
+          "type": "float",
+          "value": 0.0,
+          "repr": "0.0"
+        }
+      },
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill",
+      "operation": "FillOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "construct() missing 1 required positional argument: 'size'"
+      },
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-800",
+      "operation": "FillOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "not enough values to unpack (expected 2, got 1)"
+      },
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-abc",
+      "operation": "FillOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "not enough values to unpack (expected 2, got 1)"
+      },
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-800xabc",
+      "operation": "FillOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "invalid literal for int() with base 10: 'abc'"
+      },
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-800x600-",
+      "operation": "FillOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "Unrecognised filter spec part: "
+      },
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-800x600x10",
+      "operation": "FillOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "too many values to unpack (expected 2, got 3)"
+      },
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-800x600-d100",
+      "operation": "FillOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "Unrecognised filter spec part: d100"
+      },
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "min-800x600",
+      "operation": "MinMaxOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "min"
+        },
+        "width": {
+          "type": "int",
+          "value": 800
+        },
+        "height": {
+          "type": "int",
+          "value": 600
+        }
+      },
+      "matches_test": true,
+      "test_class": "TestMinMaxOperation"
+    },
+    {
+      "spec": "max-800x600",
+      "operation": "MinMaxOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "max"
+        },
+        "width": {
+          "type": "int",
+          "value": 800
+        },
+        "height": {
+          "type": "int",
+          "value": 600
+        }
+      },
+      "matches_test": true,
+      "test_class": "TestMinMaxOperation"
+    },
+    {
+      "spec": "min",
+      "operation": "MinMaxOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "construct() missing 1 required positional argument: 'size'"
+      },
+      "test_class": "TestMinMaxOperation"
+    },
+    {
+      "spec": "min-800",
+      "operation": "MinMaxOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "not enough values to unpack (expected 2, got 1)"
+      },
+      "test_class": "TestMinMaxOperation"
+    },
+    {
+      "spec": "min-abc",
+      "operation": "MinMaxOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "not enough values to unpack (expected 2, got 1)"
+      },
+      "test_class": "TestMinMaxOperation"
+    },
+    {
+      "spec": "min-800xabc",
+      "operation": "MinMaxOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "invalid literal for int() with base 10: 'abc'"
+      },
+      "test_class": "TestMinMaxOperation"
+    },
+    {
+      "spec": "min-800x600-",
+      "operation": "MinMaxOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "construct() takes 2 positional arguments but 3 were given"
+      },
+      "test_class": "TestMinMaxOperation"
+    },
+    {
+      "spec": "min-800x600-c100",
+      "operation": "MinMaxOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "construct() takes 2 positional arguments but 3 were given"
+      },
+      "test_class": "TestMinMaxOperation"
+    },
+    {
+      "spec": "min-800x600x10",
+      "operation": "MinMaxOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "too many values to unpack (expected 2, got 3)"
+      },
+      "test_class": "TestMinMaxOperation"
+    },
+    {
+      "spec": "width-800",
+      "operation": "WidthHeightOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "width"
+        },
+        "size": {
+          "type": "int",
+          "value": 800
+        }
+      },
+      "matches_test": true,
+      "test_class": "TestWidthHeightOperation"
+    },
+    {
+      "spec": "height-600",
+      "operation": "WidthHeightOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "height"
+        },
+        "size": {
+          "type": "int",
+          "value": 600
+        }
+      },
+      "matches_test": true,
+      "test_class": "TestWidthHeightOperation"
+    },
+    {
+      "spec": "width",
+      "operation": "WidthHeightOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "construct() missing 1 required positional argument: 'size'"
+      },
+      "test_class": "TestWidthHeightOperation"
+    },
+    {
+      "spec": "width-800x600",
+      "operation": "WidthHeightOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "invalid literal for int() with base 10: '800x600'"
+      },
+      "test_class": "TestWidthHeightOperation"
+    },
+    {
+      "spec": "width-abc",
+      "operation": "WidthHeightOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "invalid literal for int() with base 10: 'abc'"
+      },
+      "test_class": "TestWidthHeightOperation"
+    },
+    {
+      "spec": "width-800-c100",
+      "operation": "WidthHeightOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "construct() takes 2 positional arguments but 3 were given"
+      },
+      "test_class": "TestWidthHeightOperation"
+    },
+    {
+      "spec": "scale-100",
+      "operation": "ScaleOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "scale"
+        },
+        "percent": {
+          "type": "float",
+          "value": 100.0,
+          "repr": "100.0"
+        }
+      },
+      "matches_test": true,
+      "test_class": "TestScaleOperation"
+    },
+    {
+      "spec": "scale-50",
+      "operation": "ScaleOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "scale"
+        },
+        "percent": {
+          "type": "float",
+          "value": 50.0,
+          "repr": "50.0"
+        }
+      },
+      "matches_test": true,
+      "test_class": "TestScaleOperation"
+    },
+    {
+      "spec": "scale",
+      "operation": "ScaleOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "construct() missing 1 required positional argument: 'percent'"
+      },
+      "test_class": "TestScaleOperation"
+    },
+    {
+      "spec": "scale-800x600",
+      "operation": "ScaleOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "could not convert string to float: '800x600'"
+      },
+      "test_class": "TestScaleOperation"
+    },
+    {
+      "spec": "scale-abc",
+      "operation": "ScaleOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "could not convert string to float: 'abc'"
+      },
+      "test_class": "TestScaleOperation"
+    },
+    {
+      "spec": "scale-800-c100",
+      "operation": "ScaleOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "construct() takes 2 positional arguments but 3 were given"
+      },
+      "test_class": "TestScaleOperation"
+    }
+  ],
+  "run": [
+    {
+      "spec": "fill-800x600",
+      "operation": "FillOperation",
+      "image": {
+        "width": 1000,
+        "height": 1000
+      },
+      "operations": [
+        [
+          "crop",
+          [
+            0,
+            125,
+            1000,
+            875
+          ]
+        ],
+        [
+          "resize",
+          [
+            800,
+            600
+          ]
+        ]
+      ],
+      "final_size": [
+        800,
+        600
+      ],
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-200x200",
+      "operation": "FillOperation",
+      "image": {
+        "width": 539,
+        "height": 720
+      },
+      "operations": [
+        [
+          "crop",
+          [
+            0,
+            90,
+            539,
+            630
+          ]
+        ],
+        [
+          "resize",
+          [
+            200,
+            200
+          ]
+        ]
+      ],
+      "final_size": [
+        200,
+        200
+      ],
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-800x600-c100",
+      "operation": "FillOperation",
+      "image": {
+        "width": 1000,
+        "height": 1000
+      },
+      "operations": [
+        [
+          "crop",
+          [
+            0,
+            125,
+            1000,
+            875
+          ]
+        ],
+        [
+          "resize",
+          [
+            800,
+            600
+          ]
+        ]
+      ],
+      "final_size": [
+        800,
+        600
+      ],
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-80x60",
+      "operation": "FillOperation",
+      "image": {
+        "width": 1000,
+        "height": 1000,
+        "focal_point_x": 1000,
+        "focal_point_y": 500,
+        "focal_point_width": 0,
+        "focal_point_height": 0
+      },
+      "operations": [
+        [
+          "crop",
+          [
+            0,
+            125,
+            1000,
+            875
+          ]
+        ],
+        [
+          "resize",
+          [
+            80,
+            60
+          ]
+        ]
+      ],
+      "final_size": [
+        80,
+        60
+      ],
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-80x60-c100",
+      "operation": "FillOperation",
+      "image": {
+        "width": 1000,
+        "height": 1000,
+        "focal_point_x": 1000,
+        "focal_point_y": 500,
+        "focal_point_width": 0,
+        "focal_point_height": 0
+      },
+      "operations": [
+        [
+          "crop",
+          [
+            920,
+            470,
+            1000,
+            530
+          ]
+        ]
+      ],
+      "final_size": [
+        80,
+        60
+      ],
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-100x60-c100",
+      "operation": "FillOperation",
+      "image": {
+        "width": 2000,
+        "height": 1000,
+        "focal_point_x": 2000,
+        "focal_point_y": 500,
+        "focal_point_width": 0,
+        "focal_point_height": 0
+      },
+      "operations": [
+        [
+          "crop",
+          [
+            1900,
+            470,
+            2000,
+            530
+          ]
+        ]
+      ],
+      "final_size": [
+        100,
+        60
+      ],
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-50x50-c100",
+      "operation": "FillOperation",
+      "image": {
+        "width": 2000,
+        "height": 1000,
+        "focal_point_x": 1000,
+        "focal_point_y": 500,
+        "focal_point_width": 100,
+        "focal_point_height": 20
+      },
+      "operations": [
+        [
+          "crop",
+          [
+            950,
+            450,
+            1050,
+            550
+          ]
+        ],
+        [
+          "resize",
+          [
+            50,
+            50
+          ]
+        ]
+      ],
+      "final_size": [
+        50,
+        50
+      ],
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-1000x800",
+      "operation": "FillOperation",
+      "image": {
+        "width": 100,
+        "height": 100
+      },
+      "operations": [
+        [
+          "crop",
+          [
+            0,
+            10,
+            100,
+            90
+          ]
+        ]
+      ],
+      "final_size": [
+        100,
+        80
+      ],
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-1000x800-c100",
+      "operation": "FillOperation",
+      "image": {
+        "width": 1500,
+        "height": 1000,
+        "focal_point_x": 750,
+        "focal_point_y": 500,
+        "focal_point_width": 0,
+        "focal_point_height": 0
+      },
+      "operations": [
+        [
+          "crop",
+          [
+            250,
+            100,
+            1250,
+            900
+          ]
+        ]
+      ],
+      "final_size": [
+        1000,
+        800
+      ],
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-1500x1500-c100",
+      "operation": "FillOperation",
+      "image": {
+        "width": 1500,
+        "height": 1500,
+        "focal_point_x": 750,
+        "focal_point_y": 750,
+        "focal_point_width": 1500,
+        "focal_point_height": 1500
+      },
+      "operations": [
+        [
+          "crop",
+          [
+            0,
+            0,
+            1500,
+            1500
+          ]
+        ]
+      ],
+      "final_size": [
+        1500,
+        1500
+      ],
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-100x100",
+      "operation": "FillOperation",
+      "image": {
+        "width": 1,
+        "height": 1
+      },
+      "operations": [
+        [
+          "crop",
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      ],
+      "final_size": [
+        1,
+        1
+      ],
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-100x150",
+      "operation": "FillOperation",
+      "image": {
+        "width": 1,
+        "height": 1
+      },
+      "operations": [
+        [
+          "crop",
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      ],
+      "final_size": [
+        1,
+        1
+      ],
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "fill-150x100",
+      "operation": "FillOperation",
+      "image": {
+        "width": 1,
+        "height": 1
+      },
+      "operations": [
+        [
+          "crop",
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      ],
+      "final_size": [
+        1,
+        1
+      ],
+      "matches_test": true,
+      "test_class": "TestFillOperation"
+    },
+    {
+      "spec": "min-800x600",
+      "operation": "MinMaxOperation",
+      "image": {
+        "width": 1000,
+        "height": 1000
+      },
+      "operations": [
+        [
+          "resize",
+          [
+            800,
+            800
+          ]
+        ]
+      ],
+      "final_size": [
+        800,
+        800
+      ],
+      "matches_test": true,
+      "test_class": "TestMinMaxOperation"
+    },
+    {
+      "spec": "max-800x600",
+      "operation": "MinMaxOperation",
+      "image": {
+        "width": 1000,
+        "height": 1000
+      },
+      "operations": [
+        [
+          "resize",
+          [
+            600,
+            600
+          ]
+        ]
+      ],
+      "final_size": [
+        600,
+        600
+      ],
+      "matches_test": true,
+      "test_class": "TestMinMaxOperation"
+    },
+    {
+      "spec": "max-400x400",
+      "operation": "MinMaxOperation",
+      "image": {
+        "width": 1000,
+        "height": 1
+      },
+      "operations": [
+        [
+          "resize",
+          [
+            400,
+            1
+          ]
+        ]
+      ],
+      "final_size": [
+        400,
+        1
+      ],
+      "matches_test": true,
+      "test_class": "TestMinMaxOperation"
+    },
+    {
+      "spec": "max-400x400",
+      "operation": "MinMaxOperation",
+      "image": {
+        "width": 1,
+        "height": 1000
+      },
+      "operations": [
+        [
+          "resize",
+          [
+            1,
+            400
+          ]
+        ]
+      ],
+      "final_size": [
+        1,
+        400
+      ],
+      "matches_test": true,
+      "test_class": "TestMinMaxOperation"
+    },
+    {
+      "spec": "width-400",
+      "operation": "WidthHeightOperation",
+      "image": {
+        "width": 1000,
+        "height": 500
+      },
+      "operations": [
+        [
+          "resize",
+          [
+            400,
+            200
+          ]
+        ]
+      ],
+      "final_size": [
+        400,
+        200
+      ],
+      "matches_test": true,
+      "test_class": "TestWidthHeightOperation"
+    },
+    {
+      "spec": "height-400",
+      "operation": "WidthHeightOperation",
+      "image": {
+        "width": 1000,
+        "height": 500
+      },
+      "operations": [
+        [
+          "resize",
+          [
+            800,
+            400
+          ]
+        ]
+      ],
+      "final_size": [
+        800,
+        400
+      ],
+      "matches_test": true,
+      "test_class": "TestWidthHeightOperation"
+    },
+    {
+      "spec": "width-400",
+      "operation": "WidthHeightOperation",
+      "image": {
+        "width": 1000,
+        "height": 1
+      },
+      "operations": [
+        [
+          "resize",
+          [
+            400,
+            1
+          ]
+        ]
+      ],
+      "final_size": [
+        400,
+        1
+      ],
+      "matches_test": true,
+      "test_class": "TestWidthHeightOperation"
+    },
+    {
+      "spec": "height-400",
+      "operation": "WidthHeightOperation",
+      "image": {
+        "width": 1,
+        "height": 800
+      },
+      "operations": [
+        [
+          "resize",
+          [
+            1,
+            400
+          ]
+        ]
+      ],
+      "final_size": [
+        1,
+        400
+      ],
+      "matches_test": true,
+      "test_class": "TestWidthHeightOperation"
+    },
+    {
+      "spec": "scale-100",
+      "operation": "ScaleOperation",
+      "image": {
+        "width": 1000,
+        "height": 500
+      },
+      "operations": [
+        [
+          "resize",
+          [
+            1000,
+            500
+          ]
+        ]
+      ],
+      "final_size": [
+        1000,
+        500
+      ],
+      "matches_test": true,
+      "test_class": "TestScaleOperation"
+    },
+    {
+      "spec": "scale-50",
+      "operation": "ScaleOperation",
+      "image": {
+        "width": 1000,
+        "height": 500
+      },
+      "operations": [
+        [
+          "resize",
+          [
+            500,
+            250
+          ]
+        ]
+      ],
+      "final_size": [
+        500,
+        250
+      ],
+      "matches_test": true,
+      "test_class": "TestScaleOperation"
+    },
+    {
+      "spec": "scale-83.0322",
+      "operation": "ScaleOperation",
+      "image": {
+        "width": 1000,
+        "height": 500
+      },
+      "operations": [
+        [
+          "resize",
+          [
+            830,
+            415
+          ]
+        ]
+      ],
+      "final_size": [
+        830,
+        415
+      ],
+      "matches_test": true,
+      "test_class": "TestScaleOperation"
+    },
+    {
+      "spec": "scale-50",
+      "operation": "ScaleOperation",
+      "image": {
+        "width": 1000,
+        "height": 1
+      },
+      "operations": [
+        [
+          "resize",
+          [
+            500,
+            1
+          ]
+        ]
+      ],
+      "final_size": [
+        500,
+        1
+      ],
+      "matches_test": true,
+      "test_class": "TestScaleOperation"
+    },
+    {
+      "spec": "scale-50",
+      "operation": "ScaleOperation",
+      "image": {
+        "width": 1,
+        "height": 500
+      },
+      "operations": [
+        [
+          "resize",
+          [
+            1,
+            250
+          ]
+        ]
+      ],
+      "final_size": [
+        1,
+        250
+      ],
+      "matches_test": true,
+      "test_class": "TestScaleOperation"
+    }
+  ],
+  "filters": [
+    {
+      "spec": "original",
+      "operation": "DoNothingOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "original"
+        }
+      }
+    },
+    {
+      "spec": "original-x",
+      "operation": "DoNothingOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "construct() takes 1 positional argument but 2 were given"
+      }
+    },
+    {
+      "spec": "jpegquality-40",
+      "operation": "JPEGQualityOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "jpegquality"
+        },
+        "quality": {
+          "type": "int",
+          "value": 40
+        }
+      },
+      "env": {
+        "jpeg-quality": {
+          "type": "int",
+          "value": 40
+        }
+      }
+    },
+    {
+      "spec": "jpegquality-100",
+      "operation": "JPEGQualityOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "jpegquality"
+        },
+        "quality": {
+          "type": "int",
+          "value": 100
+        }
+      },
+      "env": {
+        "jpeg-quality": {
+          "type": "int",
+          "value": 100
+        }
+      }
+    },
+    {
+      "spec": "jpegquality-101",
+      "operation": "JPEGQualityOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "JPEG quality must not be higher than 100"
+      }
+    },
+    {
+      "spec": "jpegquality-abc",
+      "operation": "JPEGQualityOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "invalid literal for int() with base 10: 'abc'"
+      }
+    },
+    {
+      "spec": "jpegquality",
+      "operation": "JPEGQualityOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "construct() missing 1 required positional argument: 'quality'"
+      }
+    },
+    {
+      "spec": "avifquality-40",
+      "operation": "AvifQualityOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "avifquality"
+        },
+        "quality": {
+          "type": "int",
+          "value": 40
+        }
+      },
+      "env": {
+        "avif-quality": {
+          "type": "int",
+          "value": 40
+        }
+      }
+    },
+    {
+      "spec": "avifquality-101",
+      "operation": "AvifQualityOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "AVIF quality must not be higher than 100"
+      }
+    },
+    {
+      "spec": "avifquality-abc",
+      "operation": "AvifQualityOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "invalid literal for int() with base 10: 'abc'"
+      }
+    },
+    {
+      "spec": "avifquality",
+      "operation": "AvifQualityOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "construct() missing 1 required positional argument: 'quality'"
+      }
+    },
+    {
+      "spec": "webpquality-40",
+      "operation": "WebPQualityOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "webpquality"
+        },
+        "quality": {
+          "type": "int",
+          "value": 40
+        }
+      },
+      "env": {
+        "webp-quality": {
+          "type": "int",
+          "value": 40
+        }
+      }
+    },
+    {
+      "spec": "webpquality-101",
+      "operation": "WebPQualityOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "WebP quality must not be higher than 100"
+      }
+    },
+    {
+      "spec": "webpquality-abc",
+      "operation": "WebPQualityOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "invalid literal for int() with base 10: 'abc'"
+      }
+    },
+    {
+      "spec": "webpquality",
+      "operation": "WebPQualityOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "construct() missing 1 required positional argument: 'quality'"
+      }
+    },
+    {
+      "spec": "format-avif",
+      "operation": "FormatOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "format"
+        },
+        "format": {
+          "type": "str",
+          "value": "avif"
+        },
+        "options": {
+          "type": "tuple",
+          "value": []
+        }
+      },
+      "env": {
+        "output-format": {
+          "type": "str",
+          "value": "avif"
+        },
+        "output-format-options": {
+          "type": "tuple",
+          "value": []
+        }
+      }
+    },
+    {
+      "spec": "format-avif-lossless",
+      "operation": "FormatOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "format"
+        },
+        "format": {
+          "type": "str",
+          "value": "avif"
+        },
+        "options": {
+          "type": "tuple",
+          "value": [
+            {
+              "type": "str",
+              "value": "lossless"
+            }
+          ]
+        }
+      },
+      "env": {
+        "output-format": {
+          "type": "str",
+          "value": "avif"
+        },
+        "output-format-options": {
+          "type": "tuple",
+          "value": [
+            {
+              "type": "str",
+              "value": "lossless"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spec": "format-jpeg",
+      "operation": "FormatOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "format"
+        },
+        "format": {
+          "type": "str",
+          "value": "jpeg"
+        },
+        "options": {
+          "type": "tuple",
+          "value": []
+        }
+      },
+      "env": {
+        "output-format": {
+          "type": "str",
+          "value": "jpeg"
+        },
+        "output-format-options": {
+          "type": "tuple",
+          "value": []
+        }
+      }
+    },
+    {
+      "spec": "format-png",
+      "operation": "FormatOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "format"
+        },
+        "format": {
+          "type": "str",
+          "value": "png"
+        },
+        "options": {
+          "type": "tuple",
+          "value": []
+        }
+      },
+      "env": {
+        "output-format": {
+          "type": "str",
+          "value": "png"
+        },
+        "output-format-options": {
+          "type": "tuple",
+          "value": []
+        }
+      }
+    },
+    {
+      "spec": "format-gif",
+      "operation": "FormatOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "format"
+        },
+        "format": {
+          "type": "str",
+          "value": "gif"
+        },
+        "options": {
+          "type": "tuple",
+          "value": []
+        }
+      },
+      "env": {
+        "output-format": {
+          "type": "str",
+          "value": "gif"
+        },
+        "output-format-options": {
+          "type": "tuple",
+          "value": []
+        }
+      }
+    },
+    {
+      "spec": "format-webp",
+      "operation": "FormatOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "format"
+        },
+        "format": {
+          "type": "str",
+          "value": "webp"
+        },
+        "options": {
+          "type": "tuple",
+          "value": []
+        }
+      },
+      "env": {
+        "output-format": {
+          "type": "str",
+          "value": "webp"
+        },
+        "output-format-options": {
+          "type": "tuple",
+          "value": []
+        }
+      }
+    },
+    {
+      "spec": "format-webp-lossless",
+      "operation": "FormatOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "format"
+        },
+        "format": {
+          "type": "str",
+          "value": "webp"
+        },
+        "options": {
+          "type": "tuple",
+          "value": [
+            {
+              "type": "str",
+              "value": "lossless"
+            }
+          ]
+        }
+      },
+      "env": {
+        "output-format": {
+          "type": "str",
+          "value": "webp"
+        },
+        "output-format-options": {
+          "type": "tuple",
+          "value": [
+            {
+              "type": "str",
+              "value": "lossless"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spec": "format-ico",
+      "operation": "FormatOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "format"
+        },
+        "format": {
+          "type": "str",
+          "value": "ico"
+        },
+        "options": {
+          "type": "tuple",
+          "value": []
+        }
+      },
+      "env": {
+        "output-format": {
+          "type": "str",
+          "value": "ico"
+        },
+        "output-format-options": {
+          "type": "tuple",
+          "value": []
+        }
+      }
+    },
+    {
+      "spec": "format-heic",
+      "operation": "FormatOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "format"
+        },
+        "format": {
+          "type": "str",
+          "value": "heic"
+        },
+        "options": {
+          "type": "tuple",
+          "value": []
+        }
+      },
+      "env": {
+        "output-format": {
+          "type": "str",
+          "value": "heic"
+        },
+        "output-format-options": {
+          "type": "tuple",
+          "value": []
+        }
+      }
+    },
+    {
+      "spec": "format-heic-lossless",
+      "operation": "FormatOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "format"
+        },
+        "format": {
+          "type": "str",
+          "value": "heic"
+        },
+        "options": {
+          "type": "tuple",
+          "value": [
+            {
+              "type": "str",
+              "value": "lossless"
+            }
+          ]
+        }
+      },
+      "env": {
+        "output-format": {
+          "type": "str",
+          "value": "heic"
+        },
+        "output-format-options": {
+          "type": "tuple",
+          "value": [
+            {
+              "type": "str",
+              "value": "lossless"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spec": "format-foo",
+      "operation": "FormatOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "Format must be one of: jpeg, png, gif, webp, avif, ico, heic. Got: foo"
+      }
+    },
+    {
+      "spec": "format",
+      "operation": "FormatOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "construct() missing 1 required positional argument: 'format'"
+      }
+    },
+    {
+      "spec": "bgcolor-fff",
+      "operation": "BackgroundColorOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "bgcolor"
+        },
+        "color": {
+          "type": "tuple",
+          "value": [
+            {
+              "type": "int",
+              "value": 255
+            },
+            {
+              "type": "int",
+              "value": 255
+            },
+            {
+              "type": "int",
+              "value": 255
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spec": "bgcolor-000fff",
+      "operation": "BackgroundColorOperation",
+      "attrs": {
+        "method": {
+          "type": "str",
+          "value": "bgcolor"
+        },
+        "color": {
+          "type": "tuple",
+          "value": [
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 15
+            },
+            {
+              "type": "int",
+              "value": 255
+            }
+          ]
+        }
+      }
+    },
+    {
+      "spec": "bgcolor-foo",
+      "operation": "BackgroundColorOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "invalid literal for int() with base 16: 'o'"
+      }
+    },
+    {
+      "spec": "bgcolor-1234",
+      "operation": "BackgroundColorOperation",
+      "error": {
+        "type": "InvalidFilterSpecError",
+        "message": "Color string must be either 3 or 6 hexadecimal digits long"
+      }
+    }
+  ],
+  "image_transform": [
+    {
+      "name": "test_resize",
+      "size": [
+        640,
+        480
+      ],
+      "steps": [
+        [
+          "resize",
+          [
+            320,
+            240
+          ]
+        ]
+      ],
+      "vector": [
+        100,
+        200
+      ],
+      "transformed": [
+        {
+          "type": "float",
+          "value": 50.0,
+          "repr": "50.0"
+        },
+        {
+          "type": "float",
+          "value": 100.0,
+          "repr": "100.0"
+        }
+      ],
+      "untransformed": [
+        {
+          "type": "float",
+          "value": 100.0,
+          "repr": "100.0"
+        },
+        {
+          "type": "float",
+          "value": 200.0,
+          "repr": "200.0"
+        }
+      ],
+      "final_size": [
+        {
+          "type": "int",
+          "value": 320
+        },
+        {
+          "type": "int",
+          "value": 240
+        }
+      ],
+      "scale": [
+        {
+          "type": "float",
+          "value": 0.5,
+          "repr": "0.5"
+        },
+        {
+          "type": "float",
+          "value": 0.5,
+          "repr": "0.5"
+        }
+      ],
+      "offset": [
+        {
+          "type": "float",
+          "value": 0.0,
+          "repr": "0.0"
+        },
+        {
+          "type": "float",
+          "value": 0.0,
+          "repr": "0.0"
+        }
+      ],
+      "rect": [
+        {
+          "type": "float",
+          "value": -0.0,
+          "repr": "-0.0"
+        },
+        {
+          "type": "float",
+          "value": -0.0,
+          "repr": "-0.0"
+        },
+        {
+          "type": "float",
+          "value": 640.0,
+          "repr": "640.0"
+        },
+        {
+          "type": "float",
+          "value": 480.0,
+          "repr": "480.0"
+        }
+      ]
+    },
+    {
+      "name": "test_crop",
+      "size": [
+        640,
+        480
+      ],
+      "steps": [
+        [
+          "crop",
+          [
+            200,
+            100,
+            300,
+            200
+          ]
+        ]
+      ],
+      "vector": [
+        250,
+        150
+      ],
+      "transformed": [
+        {
+          "type": "float",
+          "value": 50.0,
+          "repr": "50.0"
+        },
+        {
+          "type": "float",
+          "value": 50.0,
+          "repr": "50.0"
+        }
+      ],
+      "untransformed": [
+        {
+          "type": "float",
+          "value": 250.0,
+          "repr": "250.0"
+        },
+        {
+          "type": "float",
+          "value": 150.0,
+          "repr": "150.0"
+        }
+      ],
+      "final_size": [
+        {
+          "type": "int",
+          "value": 100
+        },
+        {
+          "type": "int",
+          "value": 100
+        }
+      ],
+      "scale": [
+        {
+          "type": "float",
+          "value": 1.0,
+          "repr": "1.0"
+        },
+        {
+          "type": "float",
+          "value": 1.0,
+          "repr": "1.0"
+        }
+      ],
+      "offset": [
+        {
+          "type": "float",
+          "value": -200.0,
+          "repr": "-200.0"
+        },
+        {
+          "type": "float",
+          "value": -100.0,
+          "repr": "-100.0"
+        }
+      ],
+      "rect": [
+        {
+          "type": "float",
+          "value": 200.0,
+          "repr": "200.0"
+        },
+        {
+          "type": "float",
+          "value": 100.0,
+          "repr": "100.0"
+        },
+        {
+          "type": "float",
+          "value": 300.0,
+          "repr": "300.0"
+        },
+        {
+          "type": "float",
+          "value": 200.0,
+          "repr": "200.0"
+        }
+      ]
+    },
+    {
+      "name": "test_resize_then_crop",
+      "size": [
+        640,
+        480
+      ],
+      "steps": [
+        [
+          "resize",
+          [
+            320,
+            240
+          ]
+        ],
+        [
+          "crop",
+          [
+            200,
+            100,
+            300,
+            200
+          ]
+        ]
+      ],
+      "vector": [
+        500,
+        300
+      ],
+      "transformed": [
+        {
+          "type": "float",
+          "value": 50.0,
+          "repr": "50.0"
+        },
+        {
+          "type": "float",
+          "value": 50.0,
+          "repr": "50.0"
+        }
+      ],
+      "untransformed": [
+        {
+          "type": "float",
+          "value": 500.0,
+          "repr": "500.0"
+        },
+        {
+          "type": "float",
+          "value": 300.0,
+          "repr": "300.0"
+        }
+      ],
+      "final_size": [
+        {
+          "type": "int",
+          "value": 100
+        },
+        {
+          "type": "int",
+          "value": 100
+        }
+      ],
+      "scale": [
+        {
+          "type": "float",
+          "value": 0.5,
+          "repr": "0.5"
+        },
+        {
+          "type": "float",
+          "value": 0.5,
+          "repr": "0.5"
+        }
+      ],
+      "offset": [
+        {
+          "type": "float",
+          "value": -400.0,
+          "repr": "-400.0"
+        },
+        {
+          "type": "float",
+          "value": -200.0,
+          "repr": "-200.0"
+        }
+      ],
+      "rect": [
+        {
+          "type": "float",
+          "value": 400.0,
+          "repr": "400.0"
+        },
+        {
+          "type": "float",
+          "value": 200.0,
+          "repr": "200.0"
+        },
+        {
+          "type": "float",
+          "value": 600.0,
+          "repr": "600.0"
+        },
+        {
+          "type": "float",
+          "value": 400.0,
+          "repr": "400.0"
+        }
+      ]
+    },
+    {
+      "name": "test_crop_then_resize",
+      "size": [
+        640,
+        480
+      ],
+      "steps": [
+        [
+          "crop",
+          [
+            200,
+            100,
+            300,
+            200
+          ]
+        ],
+        [
+          "resize",
+          [
+            50,
+            50
+          ]
+        ]
+      ],
+      "vector": [
+        250,
+        150
+      ],
+      "transformed": [
+        {
+          "type": "float",
+          "value": 25.0,
+          "repr": "25.0"
+        },
+        {
+          "type": "float",
+          "value": 25.0,
+          "repr": "25.0"
+        }
+      ],
+      "untransformed": [
+        {
+          "type": "float",
+          "value": 250.0,
+          "repr": "250.0"
+        },
+        {
+          "type": "float",
+          "value": 150.0,
+          "repr": "150.0"
+        }
+      ],
+      "final_size": [
+        {
+          "type": "int",
+          "value": 50
+        },
+        {
+          "type": "int",
+          "value": 50
+        }
+      ],
+      "scale": [
+        {
+          "type": "float",
+          "value": 0.5,
+          "repr": "0.5"
+        },
+        {
+          "type": "float",
+          "value": 0.5,
+          "repr": "0.5"
+        }
+      ],
+      "offset": [
+        {
+          "type": "float",
+          "value": -200.0,
+          "repr": "-200.0"
+        },
+        {
+          "type": "float",
+          "value": -100.0,
+          "repr": "-100.0"
+        }
+      ],
+      "rect": [
+        {
+          "type": "float",
+          "value": 200.0,
+          "repr": "200.0"
+        },
+        {
+          "type": "float",
+          "value": 100.0,
+          "repr": "100.0"
+        },
+        {
+          "type": "float",
+          "value": 300.0,
+          "repr": "300.0"
+        },
+        {
+          "type": "float",
+          "value": 200.0,
+          "repr": "200.0"
+        }
+      ]
+    }
+  ],
+  "check_size": [
+    {
+      "size": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "float",
+            "value": 1.5,
+            "repr": "1.5"
+          },
+          {
+            "type": "float",
+            "value": 1.5,
+            "repr": "1.5"
+          }
+        ]
+      },
+      "allow_floating_point": true,
+      "ok": true
+    },
+    {
+      "size": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "float",
+            "value": 1.5,
+            "repr": "1.5"
+          },
+          {
+            "type": "float",
+            "value": 1.5,
+            "repr": "1.5"
+          }
+        ]
+      },
+      "allow_floating_point": false,
+      "error": {
+        "type": "TypeError",
+        "message": "Image size must be a 2-tuple of integers"
+      }
+    },
+    {
+      "size": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "float",
+            "value": 1.5,
+            "repr": "1.5"
+          },
+          {
+            "type": "int",
+            "value": 1
+          }
+        ]
+      },
+      "allow_floating_point": true,
+      "ok": true
+    },
+    {
+      "size": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "float",
+            "value": 1.5,
+            "repr": "1.5"
+          },
+          {
+            "type": "int",
+            "value": 1
+          }
+        ]
+      },
+      "allow_floating_point": false,
+      "error": {
+        "type": "TypeError",
+        "message": "Image size must be a 2-tuple of integers"
+      }
+    },
+    {
+      "size": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "int",
+            "value": 1
+          },
+          {
+            "type": "float",
+            "value": 1.5,
+            "repr": "1.5"
+          }
+        ]
+      },
+      "allow_floating_point": true,
+      "ok": true
+    },
+    {
+      "size": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "int",
+            "value": 1
+          },
+          {
+            "type": "float",
+            "value": 1.5,
+            "repr": "1.5"
+          }
+        ]
+      },
+      "allow_floating_point": false,
+      "error": {
+        "type": "TypeError",
+        "message": "Image size must be a 2-tuple of integers"
+      }
+    },
+    {
+      "size": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "int",
+            "value": 1
+          },
+          {
+            "type": "int",
+            "value": 1
+          }
+        ]
+      },
+      "allow_floating_point": true,
+      "ok": true
+    },
+    {
+      "size": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "int",
+            "value": 1
+          },
+          {
+            "type": "int",
+            "value": 1
+          }
+        ]
+      },
+      "allow_floating_point": false,
+      "ok": true
+    },
+    {
+      "size": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "int",
+            "value": 0
+          },
+          {
+            "type": "int",
+            "value": 1
+          }
+        ]
+      },
+      "allow_floating_point": true,
+      "error": {
+        "type": "ValueError",
+        "message": "Image width and height must both be 1 or greater"
+      }
+    },
+    {
+      "size": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "int",
+            "value": 0
+          },
+          {
+            "type": "int",
+            "value": 1
+          }
+        ]
+      },
+      "allow_floating_point": false,
+      "error": {
+        "type": "ValueError",
+        "message": "Image width and height must both be 1 or greater"
+      }
+    },
+    {
+      "size": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "int",
+            "value": 1
+          },
+          {
+            "type": "int",
+            "value": 0
+          }
+        ]
+      },
+      "allow_floating_point": true,
+      "error": {
+        "type": "ValueError",
+        "message": "Image width and height must both be 1 or greater"
+      }
+    },
+    {
+      "size": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "int",
+            "value": 1
+          },
+          {
+            "type": "int",
+            "value": 0
+          }
+        ]
+      },
+      "allow_floating_point": false,
+      "error": {
+        "type": "ValueError",
+        "message": "Image width and height must both be 1 or greater"
+      }
+    },
+    {
+      "size": {
+        "type": "list",
+        "value": [
+          {
+            "type": "int",
+            "value": 1
+          },
+          {
+            "type": "int",
+            "value": 1
+          }
+        ]
+      },
+      "allow_floating_point": true,
+      "error": {
+        "type": "TypeError",
+        "message": "Image size must be a 2-tuple"
+      }
+    },
+    {
+      "size": {
+        "type": "list",
+        "value": [
+          {
+            "type": "int",
+            "value": 1
+          },
+          {
+            "type": "int",
+            "value": 1
+          }
+        ]
+      },
+      "allow_floating_point": false,
+      "error": {
+        "type": "TypeError",
+        "message": "Image size must be a 2-tuple"
+      }
+    },
+    {
+      "size": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "int",
+            "value": 1
+          },
+          {
+            "type": "int",
+            "value": 1
+          },
+          {
+            "type": "int",
+            "value": 1
+          }
+        ]
+      },
+      "allow_floating_point": true,
+      "error": {
+        "type": "TypeError",
+        "message": "Image size must be a 2-tuple"
+      }
+    },
+    {
+      "size": {
+        "type": "tuple",
+        "value": [
+          {
+            "type": "int",
+            "value": 1
+          },
+          {
+            "type": "int",
+            "value": 1
+          },
+          {
+            "type": "int",
+            "value": 1
+          }
+        ]
+      },
+      "allow_floating_point": false,
+      "error": {
+        "type": "TypeError",
+        "message": "Image size must be a 2-tuple"
+      }
+    }
+  ]
+}
